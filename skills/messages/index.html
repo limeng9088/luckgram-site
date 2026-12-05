@@ -110,7 +110,7 @@
 <h2>工具</h2>
 <div class="tbl"><table>
 <thead><tr><th>工具</th><th>作用</th><th>参数</th><th>返回</th><th>每账号上限</th></tr></thead>
-<tbody><tr><td><code>get_messages</code></td><td>会话的最近消息，从新到旧。</td><td><code>account</code>、<code>chat</code>（<code>list_chats</code> 的 id 或用户名）、<code>limit</code>（1–100，默认 20）、<code>before_id</code></td><td><code>chat_name</code>、<code>messages</code>：<code>id</code>、<code>date</code>、<code>from_name</code>、<code>out</code>、<code>text</code>、<code>attachment</code>、<code>reply_to</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>get_messages</code></td><td>会话的最近消息，从新到旧。</td><td><code>account</code>、<code>chat</code>（<code>list_chats</code> 的 id 或用户名）、<code>limit</code>（1–100，默认 20）、<code>before_id</code></td><td><code>chat_id</code>、<code>chat_name</code>、<code>messages</code>：<code>id</code>、<code>date</code>、<code>from_id</code>、<code>from_name</code>、<code>out</code>、<code>text</code>、<code>attachment</code>、<code>reply_to</code>、<code>service</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code> 是 <code>list_accounts</code> 返回的 <code>id</code>，不填就是当前账号。在云端，每个工具还可以带 <code>device</code>。</p>
 
