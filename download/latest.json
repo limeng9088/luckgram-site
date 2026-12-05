@@ -28,19 +28,19 @@
   },
   "windows": {
     "version": "7.4.2",
-    "build": 145,
-    "commit": "480d81d",
-    "tag": "windows-7.4.2-145",
-    "published_at": "2026-11-14T14:21:39Z",
+    "build": 192,
+    "commit": "f9315fe",
+    "tag": "windows-7.4.2-192-2",
+    "published_at": "2026-12-05T02:43:47Z",
     "setup": {
-      "url": "https://dl.luckgram.cc/windows/windows-7.4.2-145/Luckgram-Setup-7.4.2-145-x64.exe",
-      "sha256": "b9b13376c3b945cb86794abacabfcde94adfc4d03fffd6190b3b3871c0427441",
-      "size": 76729221
+      "url": "https://dl.luckgram.cc/windows/windows-7.4.2-192-2/Luckgram-Setup-7.4.2-192-x64.exe",
+      "sha256": "f626e987953ffaab4c5cc9947734f17c2f381d3c4a71fbb3f9055fa23c4f48e3",
+      "size": 76745953
     },
     "portable": {
-      "url": "https://dl.luckgram.cc/windows/windows-7.4.2-145/Luckgram-7.4.2-145-x64-portable.zip",
-      "sha256": "75607d1c3cc287eef4ec83be4114718dedd1e927087c33f967bcfa61a1e02047",
-      "size": 107863589
+      "url": "https://dl.luckgram.cc/windows/windows-7.4.2-192-2/Luckgram-7.4.2-192-x64-portable.zip",
+      "sha256": "c5fecabecacdaa1db4c6fac835d87b8fd6796b55aacd976892531011b88c32b0",
+      "size": 107904691
     }
   }
 }
