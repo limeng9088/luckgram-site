@@ -110,7 +110,7 @@
 <h2>الأدوات</h2>
 <div class="tbl"><table>
 <thead><tr><th>الأداة</th><th>ما تفعله</th><th>الوسائط</th><th>القيم المُعادة</th><th>الحد لكل حساب</th></tr></thead>
-<tbody><tr><td><code>get_messages</code></td><td>أحدث رسائل المحادثة، الأحدث أولًا.</td><td><code>account</code>، <code>chat</code> (id من <code>list_chats</code> أو اسم مستخدم)، <code>limit</code> (1–100، الافتراضي 20)، <code>before_id</code></td><td><code>chat_name</code>، <code>messages</code>: <code>id</code>، <code>date</code>، <code>from_name</code>، <code>out</code>، <code>text</code>، <code>attachment</code>، <code>reply_to</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>get_messages</code></td><td>أحدث رسائل المحادثة، الأحدث أولًا.</td><td><code>account</code>، <code>chat</code> (id من <code>list_chats</code> أو اسم مستخدم)، <code>limit</code> (1–100، الافتراضي 20)، <code>before_id</code></td><td><code>chat_id</code>، <code>chat_name</code>، <code>messages</code>: <code>id</code>، <code>date</code>، <code>from_id</code>، <code>from_name</code>، <code>out</code>، <code>text</code>، <code>attachment</code>، <code>reply_to</code>، <code>service</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code> هو <code>id</code> من <code>list_accounts</code>؛ ومن دونه يُستخدم الحساب النشط. على السحابة تأخذ كل أداة <code>device</code> أيضًا.</p>
 

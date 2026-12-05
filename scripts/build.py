@@ -1159,6 +1159,8 @@ def mcp():
          t("That skill is not switched on for that account. Switch it on in the same settings page, under the account's name.", "这个账号没有开启这个 Skill。在同一个设置页里，到该账号名下把它打开。")),
         (t("“Rate limit … Try again in N seconds”", "“Rate limit … Try again in N seconds”"),
          t("The per-account limit of that tool was reached. Wait the stated time. The limits cannot be switched off.", "这个工具在该账号上达到了频率上限。等待提示的时间即可。上限不能关闭。")),
+        (t("“Telegram asks this account to wait N seconds (FLOOD_WAIT)”", "“Telegram asks this account to wait N seconds (FLOOD_WAIT)”"),
+         t("Telegram itself, not Luckgram, asked that account to slow down. Wait the stated time before using that tool on that account again.", "这是 Telegram 自己（不是 Luckgram）要求该账号放慢速度。等够提示的时间，再在这个账号上使用该工具。")),
         (t("“Luckgram Desktop is locked with a passcode”", "“Luckgram Desktop is locked with a passcode”"),
          t("Unlock the app on the computer. While it is locked nothing is listed and nothing runs.", "到电脑上解锁应用。锁定期间不列出任何账号，也不执行任何操作。")),
         (t("The cloud says no computer is online", "云端提示没有电脑在线"),
@@ -1333,8 +1335,8 @@ def skills():
 </section>
 {doc_script()}"""
     page("/skills/", t("Luckgram Skill market – what AI tools can do with each account", "Luckgram Skill 市场 – AI 工具能对每个账号做什么"),
-         t("The skills of Luckgram MCP: accounts, friends, chats, messages, groups, profile. Each one is switched on per account.",
-           "Luckgram MCP 的 Skill：账号、好友、会话、消息、群组、资料。每个 Skill 按账号单独开启。"),
+         t("The skills of Luckgram MCP: accounts, friends, chats, messages, groups, profile, proxy, bots. Each one is switched on per account.",
+           "Luckgram MCP 的 Skill：账号、好友、会话、消息、群组、资料、代理、机器人。每个 Skill 按账号单独开启。"),
          body, "skills", crumb="Skill")
 
 

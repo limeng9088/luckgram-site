@@ -110,7 +110,7 @@
 <h2>Ferramentas</h2>
 <div class="tbl"><table>
 <thead><tr><th>Ferramenta</th><th>O que faz</th><th>Argumentos</th><th>Retorno</th><th>Limite por conta</th></tr></thead>
-<tbody><tr><td><code>get_messages</code></td><td>As mensagens mais recentes de um chat, da mais nova para a mais antiga.</td><td><code>account</code>, <code>chat</code> (id de <code>list_chats</code> ou um nome de usuário), <code>limit</code> (1–100, padrão 20), <code>before_id</code></td><td><code>chat_name</code>, <code>messages</code>: <code>id</code>, <code>date</code>, <code>from_name</code>, <code>out</code>, <code>text</code>, <code>attachment</code>, <code>reply_to</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>get_messages</code></td><td>As mensagens mais recentes de um chat, da mais nova para a mais antiga.</td><td><code>account</code>, <code>chat</code> (id de <code>list_chats</code> ou um nome de usuário), <code>limit</code> (1–100, padrão 20), <code>before_id</code></td><td><code>chat_id</code>, <code>chat_name</code>, <code>messages</code>: <code>id</code>, <code>date</code>, <code>from_id</code>, <code>from_name</code>, <code>out</code>, <code>text</code>, <code>attachment</code>, <code>reply_to</code>, <code>service</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code> é o <code>id</code> de <code>list_accounts</code>; sem ele, a conta ativa é usada. Na nuvem, toda ferramenta também recebe <code>device</code>.</p>
 

@@ -110,7 +110,7 @@
 <h2>Инструменты</h2>
 <div class="tbl"><table>
 <thead><tr><th>Инструмент</th><th>Что делает</th><th>Аргументы</th><th>Возвращает</th><th>Лимит на аккаунт</th></tr></thead>
-<tbody><tr><td><code>list_chats</code></td><td>Список чатов аккаунта.</td><td><code>account</code>, <code>unread_only</code>, <code>limit</code> (1–200, по умолчанию 50), <code>offset</code></td><td><code>total</code>, <code>complete</code>, <code>chats</code>: <code>id</code>, <code>type</code>, <code>name</code>, <code>username</code>, <code>unread</code>, <code>muted</code>, <code>pinned</code>, <code>last_message_date</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>list_chats</code></td><td>Список чатов аккаунта.</td><td><code>account</code>, <code>unread_only</code>, <code>limit</code> (1–200, по умолчанию 50), <code>offset</code></td><td><code>total</code>, <code>complete</code>, <code>chats</code>: <code>id</code>, <code>type</code>, <code>name</code>, <code>username</code>, <code>unread</code>, <code>unread_mark</code>, <code>muted</code>, <code>pinned</code>, <code>last_message_date</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code> — это <code>id</code> из <code>list_accounts</code>; без него используется активный аккаунт. В облаке каждый инструмент принимает ещё и <code>device</code>.</p>
 

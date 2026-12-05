@@ -110,7 +110,7 @@
 <h2>Araçlar</h2>
 <div class="tbl"><table>
 <thead><tr><th>Araç</th><th>Ne yapar</th><th>Argümanlar</th><th>Döndürdükleri</th><th>Hesap başına sınır</th></tr></thead>
-<tbody><tr><td><code>get_messages</code></td><td>Bir sohbetin son mesajları, en yenisi başta.</td><td><code>account</code>, <code>chat</code> (<code>list_chats</code> aracından gelen id veya bir kullanıcı adı), <code>limit</code> (1–100, varsayılan 20), <code>before_id</code></td><td><code>chat_name</code>, <code>messages</code>: <code>id</code>, <code>date</code>, <code>from_name</code>, <code>out</code>, <code>text</code>, <code>attachment</code>, <code>reply_to</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>get_messages</code></td><td>Bir sohbetin son mesajları, en yenisi başta.</td><td><code>account</code>, <code>chat</code> (<code>list_chats</code> aracından gelen id veya bir kullanıcı adı), <code>limit</code> (1–100, varsayılan 20), <code>before_id</code></td><td><code>chat_id</code>, <code>chat_name</code>, <code>messages</code>: <code>id</code>, <code>date</code>, <code>from_id</code>, <code>from_name</code>, <code>out</code>, <code>text</code>, <code>attachment</code>, <code>reply_to</code>, <code>service</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code>, <code>list_accounts</code> aracının döndürdüğü <code>id</code> değeridir; verilmezse etkin hesap kullanılır. Bulutta her araç ayrıca <code>device</code> alır.</p>
 

@@ -110,7 +110,7 @@
 <h2>ابزارها</h2>
 <div class="tbl"><table>
 <thead><tr><th>ابزار</th><th>کارکرد</th><th>آرگومان‌ها</th><th>خروجی</th><th>محدودیت هر حساب</th></tr></thead>
-<tbody><tr><td><code>get_messages</code></td><td>آخرین پیام‌های یک گفتگو، از جدید به قدیم.</td><td><code>account</code>، <code>chat</code> (id از <code>list_chats</code> یا یک نام کاربری)، <code>limit</code> (۱ تا ۱۰۰، پیش‌فرض ۲۰)، <code>before_id</code></td><td><code>chat_name</code>، <code>messages</code>: <code>id</code>، <code>date</code>، <code>from_name</code>، <code>out</code>، <code>text</code>، <code>attachment</code>، <code>reply_to</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>get_messages</code></td><td>آخرین پیام‌های یک گفتگو، از جدید به قدیم.</td><td><code>account</code>، <code>chat</code> (id از <code>list_chats</code> یا یک نام کاربری)، <code>limit</code> (۱ تا ۱۰۰، پیش‌فرض ۲۰)، <code>before_id</code></td><td><code>chat_id</code>، <code>chat_name</code>، <code>messages</code>: <code>id</code>، <code>date</code>، <code>from_id</code>، <code>from_name</code>، <code>out</code>، <code>text</code>، <code>attachment</code>، <code>reply_to</code>، <code>service</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code> همان <code>id</code> از <code>list_accounts</code> است؛ بدون آن، حساب فعال به کار می‌رود. در ابر هر ابزار <code>device</code> را هم می‌گیرد.</p>
 

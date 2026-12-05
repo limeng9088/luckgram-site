@@ -110,7 +110,7 @@
 <h2>Tools</h2>
 <div class="tbl"><table>
 <thead><tr><th>Tool</th><th>What it does</th><th>Arguments</th><th>Returns</th><th>Limit per account</th></tr></thead>
-<tbody><tr><td><code>list_chats</code></td><td>The chat list of an account.</td><td><code>account</code>, <code>unread_only</code>, <code>limit</code> (1–200, default 50), <code>offset</code></td><td><code>total</code>, <code>complete</code>, <code>chats</code>: <code>id</code>, <code>type</code>, <code>name</code>, <code>username</code>, <code>unread</code>, <code>muted</code>, <code>pinned</code>, <code>last_message_date</code></td><td>–</td></tr></tbody>
+<tbody><tr><td><code>list_chats</code></td><td>The chat list of an account.</td><td><code>account</code>, <code>unread_only</code>, <code>limit</code> (1–200, default 50), <code>offset</code></td><td><code>total</code>, <code>complete</code>, <code>chats</code>: <code>id</code>, <code>type</code>, <code>name</code>, <code>username</code>, <code>unread</code>, <code>unread_mark</code>, <code>muted</code>, <code>pinned</code>, <code>last_message_date</code></td><td>–</td></tr></tbody>
 </table></div>
 <p class="fine"><code>account</code> is the <code>id</code> from <code>list_accounts</code>; without it the active account is used. On the cloud every tool also takes <code>device</code>.</p>
 
