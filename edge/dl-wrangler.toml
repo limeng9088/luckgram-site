@@ -8,4 +8,3 @@ routes = [{ pattern = "dl.luckgram.cc", custom_domain = true }]
 
 [vars]
 ORIGIN_BASE = "https://s3.luckgram.cc/luckgram-downloads"
-ORIGIN_FALLBACK = "https://luckgram-downloads-515517431844.s3.ap-southeast-1.amazonaws.com"
