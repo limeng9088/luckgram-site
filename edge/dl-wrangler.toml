@@ -1,0 +1,11 @@
+# npx wrangler deploy -c edge/dl-wrangler.toml   (account cat288)
+# The secret ORIGIN_REFERER is kept; its value is /opt/luckgram-prod/downloads-referer on sg-new.
+name = "luckgram-dl"
+main = "dl-worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = false
+routes = [{ pattern = "dl.luckgram.cc", custom_domain = true }]
+
+[vars]
+ORIGIN_BASE = "https://s3.luckgram.cc/luckgram-downloads"
+ORIGIN_FALLBACK = "https://luckgram-downloads-515517431844.s3.ap-southeast-1.amazonaws.com"

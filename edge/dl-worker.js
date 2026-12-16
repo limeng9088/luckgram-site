@@ -1,8 +1,10 @@
-// dl.luckgram.cc: app downloads served from Cloudflare's cache, origin is a private
-// S3 bucket (aws-sg, ap-southeast-1). The bucket only answers requests that carry the
-// ORIGIN_REFERER value (bucket policy), so files can't be pulled from S3 directly.
+// dl.luckgram.cc: app downloads served from Cloudflare's cache, origin is the
+// bucket luckgram-downloads in the MinIO of luckgram-server prod (sg-new, set up by its
+// deploy/host/downloads.sh). It only answers requests that carry the ORIGIN_REFERER value
+// (bucket policy), so files can't be pulled from it directly. Until the AWS bucket used
+// before is deleted, files missing here are read from it (ORIGIN_FALLBACK, same Referer).
 // Paths are versioned (/<platform>/<tag>/<file>) and never change, so they are cached
-// for a year. Bindings: ORIGIN_BASE (plain text), ORIGIN_REFERER (secret).
+// for a year. Bindings: edge/dl-wrangler.toml.
 // Manual (workflow_dispatch) builds sit one level deeper: /<platform>/manual/<tag>/<file>.
 const PATH = /^\/(android|ios|windows|macos)\/(?:manual\/)?[A-Za-z0-9._-]+\/[A-Za-z0-9._-]+\.(apk|ipa|exe|zip|dmg)$/;
 const TYPES = {
@@ -21,10 +23,15 @@ export default {
     const headers = new Headers({ Referer: env.ORIGIN_REFERER });
     const range = request.headers.get("Range");
     if (range) headers.set("Range", range);
-    const origin = await fetch(env.ORIGIN_BASE + url.pathname, {
+    const get = (base) => fetch(base + url.pathname, {
       method: request.method, headers,
       cf: { cacheEverything: true, cacheTtl: 31536000, cacheTtlByStatus: { "200-299": 31536000, "400-599": 0 } },
     });
+    let origin = await get(env.ORIGIN_BASE);
+    if (env.ORIGIN_FALLBACK && origin.status >= 400 && origin.status !== 416) {
+      const old = await get(env.ORIGIN_FALLBACK);
+      if (old.ok) origin = old;
+    }
     if (origin.status === 403 || origin.status === 404) return new Response("Not found", { status: 404 });
 
     const out = new Response(origin.body, origin);
