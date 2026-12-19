@@ -18,13 +18,13 @@
   },
   "ios": {
     "version": "13.1.1",
-    "build": 36497,
-    "commit": "f2e4bf4",
-    "tag": "ios-13.1.1-36497",
-    "published_at": "2026-12-14T11:53:12Z",
-    "url": "https://dl.luckgram.cc/ios/ios-13.1.1-36497/Luckgram-13.1.1-36497.ipa",
-    "sha256": "0233404b00027c4d1ae8275ad0b528ba6a4cb1c793b84db519b7832e9c783641",
-    "size": 85056228
+    "build": 36506,
+    "commit": "9ad17ae",
+    "tag": "ios-13.1.1-36506",
+    "published_at": "2026-12-19T20:08:44Z",
+    "url": "https://dl.luckgram.cc/ios/ios-13.1.1-36506/Luckgram-13.1.1-36506.ipa",
+    "sha256": "5f89cdf5f821a9a79ee25ce2aaa8fd4832c22882726eba8ce11b34b92e390234",
+    "size": 85218228
   },
   "windows": {
     "version": "7.4.2",
