@@ -1,19 +1,19 @@
 {
   "android": {
     "version": "13.0.3",
-    "build": 430,
-    "commit": "f03881d",
-    "tag": "android-13.0.3-430",
-    "published_at": "2026-12-14T14:25:31Z",
+    "build": 433,
+    "commit": "121c298",
+    "tag": "android-13.0.3-433",
+    "published_at": "2026-12-19T19:47:48Z",
     "arm64": {
-      "url": "https://dl.luckgram.cc/android/android-13.0.3-430/luckgram-13.0.3-arm64-v8a.apk",
-      "sha256": "2811db3daf127987ce29935790f6bede0b959c69afdaa921998707245722db21",
-      "size": 58712898
+      "url": "https://dl.luckgram.cc/android/android-13.0.3-433/luckgram-13.0.3-arm64-v8a.apk",
+      "sha256": "2c85493f70e5ad2acb4320cc885cc680667153b5140127a818f58d9e0d5b10fd",
+      "size": 58712888
     },
     "x86_64": {
-      "url": "https://dl.luckgram.cc/android/android-13.0.3-430/luckgram-13.0.3-x86_64.apk",
-      "sha256": "1bdab1333b8405dc69745a456f7d33d641f821846ca26fdd3702430081137142",
-      "size": 60229046
+      "url": "https://dl.luckgram.cc/android/android-13.0.3-433/luckgram-13.0.3-x86_64.apk",
+      "sha256": "f21e2f3af0e3ccb9de8461d5d2545ac407caaf60293768ee767da821ca6df32d",
+      "size": 60229026
     }
   },
   "ios": {
